@@ -97,8 +97,8 @@ poster so the page doesn't pull 40 MB on load; keep that if you touch the `<vide
 
 ## Known gaps (from README.md)
 
-- **Contact form:** the Squarespace form was dropped. The "Contact Us" / "Get in touch" buttons just
-  scroll to `#collab`. Search `index.html` for `TODO` — hook up Formspree or a `mailto:` link.
+- **Contact form:** the Squarespace form was dropped. "Contact Us" scrolls to `#collab`, whose
+  "Get in touch" button is a `mailto:wes@ambam.us` link. There is no form backend.
 - **Cart:** the Squarespace cart was intentionally removed (no store on a static site).
 - `privacy.html` and `terms.html` are placeholders with no real policy text.
 - Moving to the `ambam.us` domain needs a `CNAME` file plus DNS changes; see `README.md`.

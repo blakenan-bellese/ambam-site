@@ -45,9 +45,9 @@ to `YOURNAME.github.io`, plus GitHub's four A records for the apex). Then cancel
 
 ## Known gaps / TODO
 
-- **Contact form:** the original used a Squarespace form. The "Contact Us" / "Get in touch"
-  buttons currently scroll to the contact section. Hook up Formspree (or a `mailto:` link) in
-  `index.html` — search for `TODO`.
+- **Contact form:** the original used a Squarespace form. It's replaced by a `mailto:` link:
+  "Contact Us" scrolls to the contact section, whose "Get in touch" button opens an email to
+  wes@ambam.us. Swap in Formspree or similar if a real form is wanted.
 - **Cart:** the Squarespace cart icon was dropped (no store on a static site).
 - **Privacy / Terms:** placeholder pages.
 - **Video size:** `how-it-works.mp4` is ~40 MB. Fine for GitHub, but if you want a lighter
